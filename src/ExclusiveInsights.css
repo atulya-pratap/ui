@@ -117,7 +117,7 @@
   padding: 2px 6px;
   border-radius: 99px;
   background: var(--red);
-  color: #fff;
+  color: var(--on-red, #fff);
   font: 800 0.66rem/1 var(--sans);
 }
 
